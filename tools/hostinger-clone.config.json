@@ -1,0 +1,30 @@
+{
+  "ssh": {
+    "host": "YOUR_HOSTINGER_IP_OR_HOST",
+    "port": 65002,
+    "user": "YOUR_HOSTINGER_USER",
+    "identity_file": "~/.ssh/id_ed25519"
+  },
+  "source": {
+    "wpress": "/absolute/path/to/your-backup.wpress",
+    "source_url": "https://your-source-domain.com",
+    "ai1wm_plugin_package": "https://downloads.wordpress.org/plugin/all-in-one-wp-migration.7.80.zip",
+    "extension_zip": ""
+  },
+  "defaults": {
+    "protocol": "https",
+    "wp_path_template": "domains/{domain}/public_html",
+    "wp_cli": "wp"
+  },
+  "remote": {
+    "shared_remote_dir": "tmp/ai1wm-cloner"
+  },
+  "sites": [
+    {
+      "domain": "example1.com"
+    },
+    {
+      "domain": "example2.com"
+    }
+  ]
+}
